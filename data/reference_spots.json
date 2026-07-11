@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Vagos spot",
+    "note": "Behind Raven Slaughterhouse (El Burro Heights / Rancho area). Zone-level approximation, not pixel-precise.",
+    "x": 0.583,
+    "y": 0.24
+  },
+  {
+    "name": "Hippies spot",
+    "note": "Near the trailer outside Thomson Scrapyard (south LS industrial area). Approximate.",
+    "x": 0.5,
+    "y": 0.30
+  },
+  {
+    "name": "Redneck spot (Route 68)",
+    "note": "North of the Route 68 / Joshua Road corner, Grand Senora Desert. Approximate.",
+    "x": 0.40,
+    "y": 0.82
+  },
+  {
+    "name": "Armenian Mob spot",
+    "note": "Near Vespucci Movie Masks, south coast LS. Approximate.",
+    "x": 0.383,
+    "y": 0.15
+  },
+  {
+    "name": "Families spot",
+    "note": "Front entrance of BJ Smith Recreational Center, Chamberlain Hills. Approximate.",
+    "x": 0.40,
+    "y": 0.28
+  },
+  {
+    "name": "Lost MC spot",
+    "note": "Outside Ray-n-Mays Up-n-Atom Burger Diner. LOW CONFIDENCE placement, roughly north Blaine County — verify in-game.",
+    "x": 0.50,
+    "y": 0.91
+  },
+  {
+    "name": "Redneck spot (Sandy's Gas)",
+    "note": "Outside Sandy's Gas Station, Sandy Shores. Approximate.",
+    "x": 0.35,
+    "y": 0.74
+  },
+  {
+    "name": "Redneck spot (Harmony)",
+    "note": "Outside the Eastern Motel in Harmony. Approximate.",
+    "x": 0.292,
+    "y": 0.70
+  }
+]
